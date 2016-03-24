@@ -11,3 +11,4 @@ build
 .temp
 libs/moment
 libs/moment-timezone
+config.bat
